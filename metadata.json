@@ -1,0 +1,7 @@
+{
+  "name": "NovaCare Clinic",
+  "description": "A premium, modern healthcare clinic landing page with an AI-powered health concierge.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
